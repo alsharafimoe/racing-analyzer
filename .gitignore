@@ -1,0 +1,18 @@
+# macOS junk
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Node/Next (will be created soon)
+website/node_modules
+website/.next
+website/.vercel
+website/.env*
+website/dist
+
+# Optional: if reports get large, you can exclude raw outputs.
+# (leave commented for now so your reports are tracked)
+# reports/*.txt
+# reports/*.json
